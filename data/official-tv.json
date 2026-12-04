@@ -1,6 +1,6 @@
 {
   "season": "2026-2027",
-  "fetchedAt": "2026-12-03T08:08:29.857259+00:00",
+  "fetchedAt": "2026-12-04T08:07:25.678017+00:00",
   "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/calendario",
   "matches": [
     {
@@ -9,7 +9,7 @@
       "home": "CD Nacional",
       "away": "SL Benfica",
       "channels": [
-        "SPORT TV"
+        "SPORTTV2"
       ],
       "source": "SL Benfica",
       "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/calendario"
@@ -20,7 +20,7 @@
       "home": "SL Benfica",
       "away": "OFI Crete FC",
       "channels": [
-        "SPORT TV"
+        "SPORTTV5"
       ],
       "source": "SL Benfica",
       "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/calendario"
@@ -42,7 +42,7 @@
       "home": "Rio Ave FC",
       "away": "SL Benfica",
       "channels": [
-        "SPORT TV"
+        "SPORTTV2"
       ],
       "source": "SL Benfica",
       "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/calendario"
