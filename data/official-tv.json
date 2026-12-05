@@ -1,19 +1,8 @@
 {
   "season": "2026-2027",
-  "fetchedAt": "2026-12-05T08:21:05.139735+00:00",
+  "fetchedAt": "2026-12-05T20:50:47.208317+00:00",
   "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/calendario",
   "matches": [
-    {
-      "id": "sr:match:72531046",
-      "date": "2026-12-05",
-      "home": "CD Nacional",
-      "away": "SL Benfica",
-      "channels": [
-        "SPORTTV2"
-      ],
-      "source": "SL Benfica",
-      "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/calendario"
-    },
     {
       "id": "sr:match:74173130",
       "date": "2026-12-10",
@@ -109,6 +98,17 @@
       "away": "Casa Pia AC",
       "channels": [
         "BTV"
+      ],
+      "source": "SL Benfica",
+      "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/calendario"
+    },
+    {
+      "id": "sr:match:74173260",
+      "date": "2027-01-28",
+      "home": "SL Benfica",
+      "away": "AZ Alkmaar",
+      "channels": [
+        "SPORT TV"
       ],
       "source": "SL Benfica",
       "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/calendario"
