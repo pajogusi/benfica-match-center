@@ -1,19 +1,8 @@
 {
   "season": "2026-2027",
-  "fetchedAt": "2026-12-14T14:50:13.845937+00:00",
+  "fetchedAt": "2026-12-15T14:22:49.585556+00:00",
   "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/calendario",
   "matches": [
-    {
-      "id": "sr:match:72531068",
-      "date": "2026-12-14",
-      "home": "SL Benfica",
-      "away": "SC Braga",
-      "channels": [
-        "BTV"
-      ],
-      "source": "SL Benfica",
-      "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/calendario"
-    },
     {
       "id": "sr:match:72531084",
       "date": "2026-12-21",
@@ -109,6 +98,17 @@
       "away": "Moreirense FC",
       "channels": [
         "BTV"
+      ],
+      "source": "SL Benfica",
+      "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/calendario"
+    },
+    {
+      "id": "sr:match:72531184",
+      "date": "2027-02-07",
+      "home": "Estoril Praia",
+      "away": "SL Benfica",
+      "channels": [
+        "SPORT TV"
       ],
       "source": "SL Benfica",
       "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/calendario"
