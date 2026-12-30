@@ -1,19 +1,8 @@
 {
   "season": "2026-2027",
-  "fetchedAt": "2026-12-29T20:24:30.462730+00:00",
+  "fetchedAt": "2026-12-30T07:10:09.762388+00:00",
   "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/calendario",
   "matches": [
-    {
-      "id": "sr:match:72531104",
-      "date": "2026-12-29",
-      "home": "SL Benfica",
-      "away": "Sporting CP",
-      "channels": [
-        "BTV"
-      ],
-      "source": "SL Benfica",
-      "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/calendario"
-    },
     {
       "id": "sr:match:76201376",
       "date": "2027-01-05",
@@ -109,6 +98,17 @@
       "away": "CS Marítimo",
       "channels": [
         "BTV"
+      ],
+      "source": "SL Benfica",
+      "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/calendario"
+    },
+    {
+      "id": "sr:match:72531220",
+      "date": "2027-02-21",
+      "home": "Gil Vicente FC",
+      "away": "SL Benfica",
+      "channels": [
+        "SPORT TV"
       ],
       "source": "SL Benfica",
       "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/calendario"
